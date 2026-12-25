@@ -11,7 +11,7 @@ A secure, scalable REST API built with **Java 21 + Spring Boot 4**, featuring JW
 The image is published to Docker Hub on every push to `main`. No build step needed.
 
 ```bash
-git clone https://github.com/nishant-dd-24/assignment.git
+git clone https://github.com/nishant-dd-acad/assignment.git
 cd assignment
 
 cp .env.example .env
@@ -19,14 +19,14 @@ cp .env.example .env
 docker compose up --pull always
 ```
 
-| Service                 | Local URL                                   | Live URL                                          |
-|-------------------------|---------------------------------------------|---------------------------------------------------|
-| Frontend (Landing page) | http://localhost:8080                       | https://assignment.nishantdd.dev                  |
-| Login                   | http://localhost:8080/login.html            | https://assignment.nishantdd.dev/login.html       |
-| Register                | http://localhost:8080/register.html         | https://assignment.nishantdd.dev/register.html    |
-| Dashboard               | http://localhost:8080/dashboard.html        | https://assignment.nishantdd.dev/dashboard.html   |
-| Swagger UI              | http://localhost:8080/swagger-ui/index.html | https://assignment.nishantdd.dev/swagger-ui/index.html |
-| API Docs (JSON)         | http://localhost:8080/api-docs              | https://assignment.nishantdd.dev/api-docs         |
+| Service                 | Local URL                                   |
+|-------------------------|---------------------------------------------|
+| Frontend (Landing page) | http://localhost:8080                       |
+| Login                   | http://localhost:8080/login.html            |
+| Register                | http://localhost:8080/register.html         |
+| Dashboard               | http://localhost:8080/dashboard.html        |
+| Swagger UI              | http://localhost:8080/swagger-ui/index.html |
+| API Docs (JSON)         | http://localhost:8080/api-docs              |
 
 ### Option 2 — Local (requires PostgreSQL running)
 
