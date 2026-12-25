@@ -8,13 +8,13 @@ A secure, scalable REST API built with **Java 21 + Spring Boot 4**, featuring JW
 
 ### Option 1 — Docker (Recommended)
 
-The image is published to Docker Hub on every push to `main`. No build step needed.
+Docker Compose pulls a prebuilt image from Docker Hub, so no build step is needed. The image was last published on 23 April 2026 and is not updated automatically.
 
 ```bash
 git clone https://github.com/nishant-dd-acad/assignment.git
 cd assignment
 
-cp .env.example .env
+cp env.example .env
 
 docker compose up --pull always
 ```
@@ -37,7 +37,7 @@ psql -U postgres -c "CREATE USER assignment_user WITH PASSWORD 'yourpassword';"
 psql -U postgres -c "GRANT ALL PRIVILEGES ON DATABASE assignment_db TO assignment_user;"
 
 # 2. Create your .env file (or export each variable individually)
-cp .env.example .env
+cp env.example .env
 # Edit .env with your local values
 
 # 3. Build and run (Spring Boot picks up .env automatically via default fallbacks)
@@ -284,10 +284,10 @@ Tests cover `AuthService` and `TaskService` using JUnit 5 + Mockito:
 
 ## Environment Variables
 
-All variables are loaded from a `.env` file in the project root. Copy `.env.example` to get started:
+All variables are loaded from a `.env` file in the project root. Copy `env.example` to get started:
 
 ```bash
-cp .env.example .env
+cp env.example .env
 ```
 
 | Variable                     | Default                | Description                              |
